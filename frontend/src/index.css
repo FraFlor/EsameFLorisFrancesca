@@ -1,0 +1,145 @@
+/* interfaccia utente */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   background: #d8dadb;
+   color:#249b95;
+
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c465f;
+}
+
+/* stile form da compilare */
+.form {
+  background: #c4ccd4;
+  border: 1px solid #e0e4e8;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form h2 {
+  margin: 0 0 4px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 14px;
+  gap: 6px;
+}
+
+.form input,
+.form select {
+  padding: 8px 10px;
+  border: 1px solid #c4ccd4;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+/* campi orario sulla stessa linea */
+.orari {
+  display: flex;
+  gap: 14px;
+}
+
+.orari label {
+  flex: 1;
+}
+
+button[type='submit'] {
+  align-self: flex-start;
+  background: #2c465f;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button[type='submit']:hover:not(:disabled) {
+  background: #4a76a0;
+}
+
+button[type='submit']:disabled {
+  background: #639fd6;
+  cursor: not-allowed;
+}
+
+/* Messaggi*/
+.messaggio {
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.errore {
+  background: #fde8e8;
+  color: #9b1c1c;
+  border: 1px solid #f8b4b4;
+}
+
+.successo {
+  background: #def7ec;
+  color: #03543f;
+  border: 1px solid #84e1bc;
+}
+
+/* stile tabella prenotazioni */
+.tabella {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border: 1px solid #2c465f;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tabella th,
+.tabella td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid #2c465f;
+}
+
+.tabella th {
+  background: #2c465f;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.tabella tr:last-child td {
+  border-bottom: none;
+}
+
+.tabella tr:hover td {
+  background: #f8fafc;
+}
+
+.vuoto {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+}
+
